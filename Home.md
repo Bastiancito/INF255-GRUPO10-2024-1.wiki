@@ -1,10 +1,10 @@
-# Wiki Grupo 09 
+# Wiki Grupo 10 
 Los elementos trabajados son los siguientes:
-- [Objetivos y criterios de éxito](https://gitlab.com/inf236-grupo09-2023-2/INF236-GRUPO09-2023-2/-/wikis/Objetivos-y-criterios-de-%C3%A9xito)
+- [Objetivos y criterios de éxito](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Objetivos-y-criterios-de-éxito)
 - [Actores relevantes y Diagrama de contexto](
-https://gitlab.com/inf236-grupo09-2023-2/INF236-GRUPO09-2023-2/-/wikis/Actores-relevantes-y-Diagrama-de-contexto)
-- [Modelo de Dominio](https://gitlab.com/inf236-grupo09-2023-2/INF236-GRUPO09-2023-2/-/wikis/Modelo-de-dominio)
-- [Diagramas de secuencia](https://gitlab.com/inf236-grupo09-2023-2/INF236-GRUPO09-2023-2/-/wikis/Diagramas-de-Secuencia)
-- [MVC](https://gitlab.com/inf236-grupo09-2023-2/INF236-GRUPO09-2023-2/-/wikis/MVC)
-- [Evidencias proyecto base](https://gitlab.com/benjjotas9/INF236-GRUPO09-2023-2/-/wikis/Evidencia-proyecto-base)
-- [Servicios](https://gitlab.com/benjjotas9/INF236-GRUPO09-2023-2/-/wikis/Servicios)
+https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Actores-relevantes-y-Diagrama-de-contexto)
+- [Modelo de Dominio](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Modelo-de-dominio)
+- [Diagramas de secuencia](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Diagramas-de-Secuencia)
+- [MVC](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/MVC)
+- [Evidencias proyecto base](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Evidencia-proyecto-base)
+- [Servicios](https://github.com/Bastiancito/INF236-GRUPO09-2023-2/wiki/Servicios)
