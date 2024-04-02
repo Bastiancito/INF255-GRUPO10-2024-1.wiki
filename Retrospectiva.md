@@ -12,7 +12,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 - Stakeholders: 
 
-1/6: 
+1/6: Recognized
 
 1: Se identificaron grupos tales como: Clientes, Proveedores y Veysa Manualidades. 
 
@@ -20,7 +20,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 3: Se definen responsabilidades acordes a necesidades. 
 
-2/6: 
+2/6: Represented
 
 1: Se acuerdan las distintas responsabilidades de cada grupo. 
 
@@ -30,7 +30,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 4: Se respeta la forma de trabajo. 
 
-3/6:   
+3/6: Involved  
 
 1:  Representantes asisten al equipo encargado. 
 
@@ -38,7 +38,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 3: Se informan con prontitud los cambios. 
 
-4/6: 
+4/6: In Agreement
 
 1: Se acuerdan las mínimas expectativas del proyecto. 
 
@@ -50,13 +50,13 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 5: Prioridades jerarquizadas y se balancean las perspectivas del trabajo. 
 
-5/6:  
+5/6:  Satisfied for Deployment
 
 1: No se recibió feedback del stakeholder. 
 
 - Opportunity: 
 
-1/6:   
+1/6: Identified
 
 1: La idea potencial de Veysa Manualidades, para ventas fue identificada 
 
@@ -64,7 +64,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 3: Clientes, proveedores, medios de comunicación envueltos. 
 
-2/6: 
+2/6: Solution Needed
 
 1: Solución identificada, crear un software para ventas. 
 
@@ -76,7 +76,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 5: Solución propuesta: creación de software para ventas y gestión. 
 
-3/6: 
+3/6: Value Established
 
 1: Oportunidad de valor cuantificado, potencial de crecimiento 
 
@@ -88,7 +88,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 5: Los resultados del proyecto quedaron claros y cuantificados. 
 
-4/6: 
+4/6: Viable
 
 1: Como equipo quedo la solución descrita. 
 
@@ -102,7 +102,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 6: La búsqueda de la solución se considera viable. 
 
-5/6: 
+5/6: Addressed
 
 1: Como equipo la oportunidad está siendo abordada por la solución propuesta. 
 
@@ -111,7 +111,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 3: No podemos definir si los stakeholders están satisfechos o no, por la falta de reuniones que tuvimos con el cliente. 
 
 - Software System: 
-1/6: 
+1/6: Architecture Selected 
 
 1: Arquitectura utilizada son documentación del proyecto y pruebas de codigo. 
 
@@ -121,7 +121,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 4: Se tomo la decision de hacer la construccion de un programa desde 0. 
 
-2/6: 
+2/6: Demonstrable
 
 1: Se presentaron las características de toda nuestra arquitectura de trabajo. 
 
@@ -135,7 +135,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 6: Se realizaron las configuraciones del sistema. 
 
-3/6: 
+3/6: Usable
 
 1: El sistema es un prototipo usable que cuenta con las funciones pedidas ya integradas. 
 
@@ -147,7 +147,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 - Work: 
 
-1/6: 
+1/6: Initiated 
 
 1: Se tiene claro el resultado requerido. 
 
@@ -163,7 +163,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 7: Se priorizan las distintas prioridades de acuerdo con su importancia. 
 
-2/6: 
+2/6: Prepared
 
 1: Se asume compromiso. 
 
@@ -189,7 +189,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
  
 
-3/6:   
+3/6: Started  
 
 1: Se inicia el desarrollo. 
 
@@ -199,7 +199,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 4: Se progresa en las tareas designadas. 
 
-4/6: 
+4/6: Under Control
 
 1:  Se completan las tareas. 
 
@@ -215,7 +215,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 - Way of Working: 
 
-1/6: 
+1/6: Principes Established
 
 1: El equipo apoya constantemente los principios. 
 
@@ -235,7 +235,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
  
 
-2/6: 
+2/6: Foundation Established
 
 1: Prácticas y herramientas clave seleccionadas. 
 
@@ -251,7 +251,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
  
 
-3/6:   
+3/6:   In use
 
 1: Prácticas y herramientas en uso constante. 
 
@@ -265,7 +265,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 6: Las prácticas y herramientas respaldan la colaboración. 
 
-4/6: 
+4/6: In place
 
 1:  Utilizado por todo el equipo. 
 
@@ -273,7 +273,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 3: Inspeccionado y adaptado por todo el equipo. 
 
-5/6: 
+5/6: Working Well
 
 1: Progresos previsibles que se están realizando. 
 
@@ -283,7 +283,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 4: sintonizado continuamente. 
 
-6/6: 
+6/6: Retired
 
 1: Vamos a seguir usándolo.  
 
@@ -291,7 +291,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 - Team: 
 
-1/6: 
+1/6: Seeded
 
 1:  Misión definida. 
 
@@ -315,7 +315,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
  
 
-2/6: 
+2/6: Formed
 
 1: Mínimo de miembros alcanzado. 
 
@@ -337,7 +337,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
  
 
-3/6:   
+3/6:   Collaborating
 
 1: Trabajo unitario entre miembros del equipo. 
 
@@ -347,7 +347,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 4: Los miembros se conocen. 
 
-4/6: 
+4/6: Performing
 
 1: Cumplimiento constante de los compromisos. 
 
@@ -359,7 +359,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 5: Pérdidas constantemente eliminadas. 
 
-5/6: 
+5/6: Adjourned
 
 1: Responsabilidades cumplidas. 
 
@@ -391,7 +391,7 @@ Basando en el checklist de SEMAT, brindada en clases, tenemos el siguiente caso 
 
 Requiriments: 
 
-1/6:  
+1/6:  Conceived
 
 Los stakeholders en la primera reunion estan de acuerdo con el sistema a producir. 
 
@@ -403,7 +403,7 @@ La oportunidad de la necesidad de un sistema es reconocida.
 
  
 
-2/6: 
+2/6: Bounded
 
 Stakeholders de desarrollo identificados (Equipo, profesor y ayudantes) 
 
@@ -423,7 +423,7 @@ Restricciones identificados y considerados en la elaboracion del sistema.
 
 Idenficados las suposiciones. 
 
-3/6:  
+3/6:  Coherent
 
 Los requisitos son compartidos y documentados como equipo. 
 
@@ -443,7 +443,7 @@ Se trataron los conflictos.
 
 El equipo sabe y esta de acuerdo lo que hay que entregar. 
 
-4/6: 
+4/6: Acceptable
 
 La solucion aceptable esta documentada y descrita. 
 
@@ -455,7 +455,7 @@ Los requerimientos son testables
 
 Oportunidad de requerimiento abordada. 
 
-5/6:  
+5/6:  Addressed
 
 El sistema no es lo suficientemente abordado para ser aceptable X 
 
