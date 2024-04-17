@@ -1,4 +1,4 @@
 El modelo de dominio será esencial para comprender y representar las entidades clave de este sistema. Cabe destacar que en la relación cliente-comprobante, consideramos que un cliente genera cero a muchos comprobantes, puesto que si a lo largo del tiempo va haciendo compras, este ira generando múltiples comprobantes. Ademas se agregaron los insumos los que serán necesarios para confeccionar los productos, también agregamos la relación entre los productos y el comprobante, puesto que lo pasamos por alto, quedando así un modelo de dominio mas estructurado. Las relaciones agregadas como bien se puede observar son muchos a muchos, puesto que un producto puede aparecer en muchos comprobantes y un comprobante puede tener múltiples productos. Similarmente en la de insumos sabemos que varios productos pueden utilizar el mismo insumo o un insumo se puede utilizar en la fabricación de varios productos diferentes. 
 
 
-![modelodedominio.svg.drawio.svg](uploads/db932cd4f482ff29f3f012b9ed3373f2/modelodedominio.svg.drawio.svg)____
+![modelodedominio.svg.drawio.svg](uploads/db932cd4f482ff29f3f012b9ed3373f2/modelodedominio.svg.drawio.svg)
