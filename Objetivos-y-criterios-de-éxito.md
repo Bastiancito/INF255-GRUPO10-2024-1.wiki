@@ -1,8 +1,8 @@
 ## Objetivos del proyecto desde el punto de vista de negocio:
 
-- **Gestión completa e intuitiva de la plataforma:** Implementar una plataforma que permita a la pyme gestionar de manera eficiente la información de sus productos, pedidos y agenda.
+- **Gestión completa e intuitiva de la plataforma:** Implementar una plataforma que permita a las pymes gestionar de manera eficiente la información de sus productos, pedidos y agenda.
 
-- **Mejorar la experiencia del cliente:** Facilitar una conversación entre la pyme y el cliente a través de la plataforma, dando un canal rápido y directo a consultas, cotizaciones, reservas, etc.
+- **Mejorar la experiencia del cliente/gestor:** Facilitar una conversación entre las pymes y el cliente/gestor a través de la plataforma, dando un canal rápido y directo a consultas, cotizaciones, reservas, etc.
 
 - **Optimización de recursos:** Mejorar la asignación de recursos al tener un registro especializado de los pedidos, ventas y productos, que permita tener una planificación más efectiva de la producción y su stock.
 
