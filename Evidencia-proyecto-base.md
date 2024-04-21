@@ -1,6 +1,6 @@
 - Imágenes del Docker con el contenedor API-Productos ya levantado:
 
-
+![Descripción_de_la_imagen](uploads/42efea0210e584eab7db5e226e7640f0/image.png)
 ![image](uploads/42efea0210e584eab7db5e226e7640f0/image.png)  
 
 
