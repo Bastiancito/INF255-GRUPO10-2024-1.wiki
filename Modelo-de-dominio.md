@@ -4,8 +4,7 @@
 
 - El modelo de dominio es el siguiente:
 
+<center><img src=https://github.com/Bastiancito/INF255-GRUPO10-2024-1/assets/129925215/f4b08cc3-3501-4706-9430-1042500037f8 alt="Texto alternativo" width="800"></center>
 
 
 
-
-![Modelo dominio new](https://github.com/Bastiancito/INF255-GRUPO10-2024-1/assets/129925215/f4b08cc3-3501-4706-9430-1042500037f8)
