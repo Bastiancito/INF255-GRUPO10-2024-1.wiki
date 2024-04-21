@@ -36,7 +36,7 @@ En esta sección de la Wiki, vamos a documentar todo lo relacionado con el uso d
 ![image](uploads/e382325739d660790df799793bec49eb/image.png)  
 
 
-Avance en la API-Clientes (CRUD):
+- Avance en la API-Clientes (CRUD):
 
 
 ![image](uploads/d6e215134ca1362eee2048cfdf57ee44/image.png)  
