@@ -1,4 +1,6 @@
 En esta sección de la Wiki, vamos a documentar todo lo relacionado con el uso de la API, ya sea la de API, productos o el API del Microservicio que elegimos como equipo:  
+
+
 Evidencia de CRUD de la API-Productos (Condiciones básicas):![image__1_](uploads/4efed8a97838acc7b2630f0c2712ac6d/image__1_.png)
 
 ![image__2_](uploads/dc6248d1bcd626cb57a898e3f542b1c0/image__2_.png)
