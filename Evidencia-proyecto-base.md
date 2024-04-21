@@ -1,5 +1,7 @@
 - Imágenes del Docker con el contenedor API-Productos ya levantado  
+
 ![image](uploads/42efea0210e584eab7db5e226e7640f0/image.png)  
+
 - Avances del codigo para el CRUD  
 ![image](uploads/666a155b87ed77674708d8997bcbe600/image.png)  
 ![image](uploads/8127e95b8f0fbc457bed83865ee1476b/image.png)  
