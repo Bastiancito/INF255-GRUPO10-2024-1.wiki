@@ -1,3 +1,6 @@
+- Para el proceso descrito decidimos hacer el siguiente **BPMN**:
+
+
 ![BPMN 2 ISo](https://github.com/Bastiancito/INF255-GRUPO10-2024-1/assets/129925215/8d379eb3-5489-4c5f-b765-6c45d280fc43)
 
 
