@@ -3,7 +3,7 @@
   2. **Emprendedores:** Vendrían siendo el/los dueños de cada pyme, quien aporta con la información de lo que ofrecen y reciben los respectivos pedidos hechos por los clientes.
   3. **Gestor Colaborativo:** Es aquel que tiene una figura de administrador dentro del espacio, siendo capaz de visualizar la actividad de cada pyme y posee atribuciones exclusivas.
 
-*Actualización: Quitamos el actor de manufactura, ya que no es relevante en esta actualización del proyecto, cambiamos de "Usuario" a "Clientes" y  añadimos a "Gestor Colaborativo".*
+*Actualización: Quitamos el actor de manufactura, ya que no es relevante en esta actualización del proyecto, cambiamos de "Usuario" a "Clientes" y  añadimos a "Gestor Colaborativo" y a "Emprendedores".*
 
 - **El diagrama de contexto elaborado es el siguiente:**
 
