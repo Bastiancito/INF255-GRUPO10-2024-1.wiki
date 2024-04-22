@@ -6,6 +6,8 @@
 
 - **Optimización de recursos:** Mejorar la asignación de recursos al tener un registro especializado de los pedidos, ventas y productos, que permita tener una planificación más efectiva de la producción y su stock.
 
+*Actualización: Aquí pluralizamos en general los objetivos, añadiendo también al gestor colaborativo, ya que el tendrá la capacidad de poder comunicarse con cada pyme.*
+
 ## Criterio de éxito según el punto de vista de negocio:
 
 - **Aumentar las ventas:** Incrementar el volumen de ventas en un % mayor en comparación al semestre anterior es un indicador de un éxito.
@@ -14,3 +16,6 @@
 
 - **Mejorar la eficiencia operativa:** Disminuir un cierto % el tiempo dedicado a las tareas de administración en cuanto a la gestión de productos y pedidos.
 
+- **Espacio colaborativo eficiente:** Aumentar la satisfacción del cliente al tener muchas más opciones para elegir.
+
+*Actualización: Agregamos un criterio, el cual se refiere a el gran abanico de opciones a la hora de entrar a la plataforma por parte del cliente.*
