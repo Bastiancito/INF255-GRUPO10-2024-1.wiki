@@ -1,4 +1,4 @@
-IDENTIFICACIÓN DE CONCERS IMPORTANTES
+# IDENTIFICACIÓN DE CONCERS IMPORTANTES
 
 ***
 
@@ -75,3 +75,13 @@ _**Trade-off y Riesgos de Seguridad:**_
 
 * Trade-offs: Aumentar la seguridad en el sistema implica implementar medidas como autenticación multifactor, encriptación de datos y protección contra ataques, lo cual puede implementar la complejidad y el costo del desarrollo y mantenimiento.
 * Riesgos: El aumento de la complejidad puede llevar a errores de implementación, afectando la experiencia del usuario con procesos de autenticación más largos y potenciales problemas de rendimiento debido a la sobrecarga de encriptación. Además, una mayor inversión en infraestructura de seguridad puede desviar recursos de otras áreas críticas del proyecto.
+
+## EXPLICACIÓN MODIFICACIONES
+
+***
+* Las modificaciones al código se basaron en mejorar la usabilidad dentro del sistema, para esto eliminamos la “API_PYMES” ya que buscamos flexibilizar la relación entre los productos y las pymes registradas en la base de datos, se crearon nuevos endpoints que permiten establecer una relación entre una pyme específica y uno o muchos productos, todo esto mediante una tabla de intersección entre las tablas de productos y de pymes de la base de datos.
+
+* Se hizo una mejora respecto a la HU8, nuestro sistema además de permitir realizar un filtro para agilizar la búsqueda de una pyme registrada dentro de la plataforma, a la hora de seleccionar la pyme, el contenedor de productos también se actualiza y solamente muestra los productos que vende específicamente la pyme seleccionada.
+
+* La razón por la que elegimos modificar esta parte del código fue porque de esta forma agilizamos la usabilidad del sistema por parte del usuario, logramos lo que busca el cliente, lo cual es permitir que en el sistema varias pymes puedan vender sus productos, y aunque no está implementado por completo un sistema de compra, este ya es un paso, ya que permite que otros usuarios puedan seleccionar una pyme registrada dentro del sistema y que al seleccionarla solo puedan ver los productos que vende la pyme que se seleccionó.
+
