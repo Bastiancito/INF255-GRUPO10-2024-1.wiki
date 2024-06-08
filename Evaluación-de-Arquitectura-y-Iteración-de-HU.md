@@ -51,7 +51,7 @@ _**Modificabilidad**_
 * Análisis: Suponiendo que el diseño ya incluye componentes modulares y desacoplados, la arquitectura permite cambios sin afectar otros módulos.
 * Cambios Necesarios: Si el diseño no aborda la modificabilidad, sería necesario reestructurar los componentes para mejorar la modularidad y desacoplamiento. La implementación de una capa de abstracción podría ser una solución adicional.
 
-_**Seguridad: **_
+_**Seguridad:**_
 
 * Análisis: La seguridad debe ser integral, abordando autenticación robusta, encriptación de datos y protección contra ataques comunes para garantizar la integridad y confidencialidad de la información.
 * Cambios necesarios: Implementar autenticación multifactor (MFA), encriptar todas las comunicaciones con HTTPS y datos sensibles en la base de datos y adoptar prácticas seguras de codificación como el uso de consultas preparadas y sanitización de entradas.
