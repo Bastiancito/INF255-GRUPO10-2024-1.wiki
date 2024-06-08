@@ -61,15 +61,15 @@ _**IDENTIFICACIONES DE TRADE-OFF Y RIESGOS**_
 
 **Trade-off y Riegos de Usabilidad:**
 
-> Trade-offs Un diseño centrado en la usabilidad puede limitar la flexibilidad para personalizar la plataforma según las necesidades específicas de diferentes PYMEs.
-> Riesgos: Menor adaptabilidad de la plataforma a nichos de mercado específicos o funcionalidades avanzadas.
+* Trade-offs Un diseño centrado en la usabilidad puede limitar la flexibilidad para personalizar la plataforma según las necesidades específicas de diferentes PYMEs.
+* Riesgos: Menor adaptabilidad de la plataforma a nichos de mercado específicos o funcionalidades avanzadas.
 
 _**Trade-offs y Riesgos de Modificabilidad:**_
 
-> Trade-offs: Mejorar la modificabilidad puede incrementar la complejidad inicial del diseño y el tiempo de desarrollo debido a la necesidad de definir interfaces y componentes modulares.
-> Riesgos: Riesgo de sobrediseño donde la arquitectura se vuelve innecesariamente compleja, afectando otros atributos como el rendimiento.
+* Trade-offs: Mejorar la modificabilidad puede incrementar la complejidad inicial del diseño y el tiempo de desarrollo debido a la necesidad de definir interfaces y componentes modulares.
+* Riesgos: Riesgo de sobrediseño donde la arquitectura se vuelve innecesariamente compleja, afectando otros atributos como el rendimiento.
 
 _**Trade-off y Riesgos de Seguridad:**_
 
-> Trade-offs: Aumentar la seguridad en el sistema implica implementar medidas como autenticación multifactor, encriptación de datos y protección contra ataques, lo cual puede implementar la complejidad y el costo del desarrollo y mantenimiento.
-> Riesgos: El aumento de la complejidad puede llevar a errores de implementación, afectando la experiencia del usuario con procesos de autenticación más largos y potenciales problemas de rendimiento debido a la sobrecarga de encriptación. Además, una mayor inversión en infraestructura de seguridad puede desviar recursos de otras áreas críticas del proyecto.
+* Trade-offs: Aumentar la seguridad en el sistema implica implementar medidas como autenticación multifactor, encriptación de datos y protección contra ataques, lo cual puede implementar la complejidad y el costo del desarrollo y mantenimiento.
+* Riesgos: El aumento de la complejidad puede llevar a errores de implementación, afectando la experiencia del usuario con procesos de autenticación más largos y potenciales problemas de rendimiento debido a la sobrecarga de encriptación. Además, una mayor inversión en infraestructura de seguridad puede desviar recursos de otras áreas críticas del proyecto.
