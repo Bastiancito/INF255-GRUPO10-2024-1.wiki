@@ -4,7 +4,7 @@ IDENTIFICACIÓN DE CONCERS IMPORTANTES
 
 > Escenario: Intuición y Facilidad de Uso
 > Descripción: "Queremos que los usuarios encuentren el sistema intuitivo y fácil de usar."
-> Explicación del Concern:
+* Explicación del Concern:
 
 La usabilidad es un atributo de calidad que se refiere a la facilidad con la que los usuarios pueden aprender a utilizar un sistema, su eficiencia en el uso del sistema, la retención del uso aprendido, la tasa de errores y la satisfacción del usuario. Un sistema con buena usabilidad es intuitivo, fácil de navegar y reduce la carga cognitiva del usuario.
 
@@ -16,7 +16,7 @@ La usabilidad es un atributo de calidad que se refiere a la facilidad con la que
 
 > Escenario: Incorporación de Nuevas Funcionalidades
 > Descripción: "Queremos agregar nuevas funcionalidades al sistema sin realizar cambios significativos en la arquitectura existente."
-> Explicación del Concern:
+* Explicación del Concern:
 
 La modificabilidad es la capacidad del sistema para facilitar el cambio. Esto incluye la adición, eliminación o modificación de funcionalidades sin introducir errores o afectar negativamente otros componentes del sistema. La modificabilidad es crucial en sistemas que deben adaptarse rápidamente a nuevas necesidades del negocio o cambios tecnológicos.
 
@@ -30,7 +30,7 @@ La modificabilidad es la capacidad del sistema para facilitar el cambio. Esto in
 
 > Escenario: Prevencion de acceso no autorizado
 > Descripción: "Un usuario no autorizado intenta acceder al sistema de administración de productos"
-> Explicación del Concern:
+* Explicación del Concern:
 
 La seguridad en el desarrollo de software se enfoca en proteger la integridad, confidencialidad y disponibilidad de la información y los recursos del sistema contra accesos no autorizados, ataques y amenazas potenciales.
 
