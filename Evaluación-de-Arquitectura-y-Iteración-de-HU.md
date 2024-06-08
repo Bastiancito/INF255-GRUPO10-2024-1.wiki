@@ -1,6 +1,6 @@
 # IDENTIFICACIÓN DE CONCERS IMPORTANTES
 
-**Usabilidad**
+_**Usabilidad**_
 
 > Escenario: Intuición y Facilidad de Uso
 > Descripción: "Queremos que los usuarios encuentren el sistema intuitivo y fácil de usar."
@@ -12,7 +12,7 @@ La usabilidad es un atributo de calidad que se refiere a la facilidad con la que
 * Impacto en Atributos de Calidad: Este concern impacta en la usabilidad y accesibilidad.
 * Decisiones de Arquitectura: Diseño de una interfaz de usuario (UI) amigable y pruebas de usabilidad para asegurar que los usuarios puedan navegar y utilizar la plataforma de manera eficiente.
 
-**Modificabilidad**
+_**Modificabilidad**_
 
 > Escenario: Incorporación de Nuevas Funcionalidades
 > Descripción: "Queremos agregar nuevas funcionalidades al sistema sin realizar cambios significativos en la arquitectura existente."
