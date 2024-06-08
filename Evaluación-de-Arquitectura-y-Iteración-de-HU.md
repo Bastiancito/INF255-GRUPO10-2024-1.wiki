@@ -26,7 +26,7 @@ La modificabilidad es la capacidad del sistema para facilitar el cambio. Esto in
 * Uso de Interfaces: Definir interfaces claras y estables para componentes que puedan cambiar frecuentemente.
 
 
-**Seguridad**
+_**Seguridad**_
 
 > Escenario: Prevencion de acceso no autorizado
 > Descripción: "Un usuario no autorizado intenta acceder al sistema de administración de productos"
