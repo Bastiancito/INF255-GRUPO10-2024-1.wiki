@@ -1,5 +1,5 @@
 **Recomendaciones hechas por el software**  
-1. API_CLIENTES/src/controllers/clientesController.js  
+1.API_CLIENTES/src/controllers/clientesController.js  
 
 Problema: 'If' no debería ser la única declaración en un bloque 'else'.  
 Acción: Reestructurar la lógica condicional. Se implementará esta recomendación, en las dos partes del codigo que tiene este issue.  
