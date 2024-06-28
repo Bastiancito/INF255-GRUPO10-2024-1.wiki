@@ -1,5 +1,6 @@
 **Recomendaciones hechas por el software**  
-[Pagina web del sonarcloud del proyecto](https://sonarcloud.io/project/overview?id=Bastiancito_INF255-GRUPO10-2024-1)
+[Pagina web del sonarcloud del proyecto]  
+(https://sonarcloud.io/project/overview?id=Bastiancito_INF255-GRUPO10-2024-1)
 **API_CLIENTES/src/controllers/clientesController.js**    
 
 Problema: 'If' no debería ser la única declaración en un bloque 'else'.  
